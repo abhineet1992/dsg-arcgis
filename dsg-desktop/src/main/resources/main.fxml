@@ -1,0 +1,21 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.dsg.desktop.view.MainViewController">
+  <top>
+    <ToolBar>
+      <Label text="Samples:" />
+      <TextField fx:id="samplesField" promptText="e.g. 0,1,2,-2,3" prefWidth="300" />
+      <Label text="Clip σ" />
+      <TextField fx:id="clipField" promptText="3.0" prefWidth="60" />
+      <Button fx:id="normalizeBtn" text="Normalize + Clip" onAction="#onNormalize" />
+    </ToolBar>
+  </top>
+  <center>
+    <StackPane fx:id="mapContainer" />
+  </center>
+  <bottom>
+    <TextArea fx:id="outputArea" prefRowCount="4" />
+  </bottom>
+</BorderPane>

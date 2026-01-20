@@ -1,0 +1,25 @@
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: dsg-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+security:
+  apiKeyHeader: X-API-KEY
+
+dsg:
+  arcgis:
+    portalUrl: https://www.arcgis.com
+    oauth:
+      clientId: ${ARCGIS_CLIENT_ID:}
+      clientSecret: ${ARCGIS_CLIENT_SECRET:}
+  processing:
+    maxGridSize: 2048
